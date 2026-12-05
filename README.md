@@ -4,4 +4,8 @@
 
 Liquid Glass design for iOS 26+
 
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/b4e9a698-f708-4d65-9a72-003fa10c4695" />
+
+
+
 An Android version is in the works.
