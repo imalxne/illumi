@@ -10,7 +10,7 @@ Sleek & lightweight image editor with Liquid Glass design for iOS 26+
 New feature updates + Android version are coming soon.
 </p>
 <p align="center">
-Drop a ⭐️ if you've been looking for a clean, lightweight PS alternative and stay updated on new releases.
+Drop a ⭐️ if you've been looking for a PS alternative & stay updated on new releases.
 </p>
 
 <p align="center">
